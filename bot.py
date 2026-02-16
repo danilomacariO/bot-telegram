@@ -1,4 +1,5 @@
 import re
+import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 
@@ -21,4 +22,5 @@ app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, responder))
 
 print("BOT LIGADO")
 app.run_polling()
+
 
