@@ -2,7 +2,7 @@ import re
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 
-TOKEN = "8196627970:AAGnlkwumda5_5TlSWICDZRmudvLFWJEB6A"
+TOKEN = os.getenv("TOKEN")
 LINK_MODELO = "https://ads.vupi.bet.br/qpdwm85y?aposta="
 
 async def responder(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -21,3 +21,4 @@ app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, responder))
 
 print("BOT LIGADO")
 app.run_polling()
+
